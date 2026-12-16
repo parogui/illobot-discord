@@ -17,8 +17,8 @@ from dotenv import dotenv_values
 secrets=dotenv_values(".env")
 
 # Available commands that are going to be read by the bot
-AVAILABLE_COMMANDS = ["!baño", "!nopucmes", "!help", "!tocate", "!ducha", "!cafe", "!volvi", "!focus","!desayuno","!mirienda","!matcha","!ban","!cosorro","!joder","!frio"]
-ALT_COMMANDS = ["!tócate", "!duchita", "!café", "!cafecito", "!volví","!desayunito","!merienda","!besito","!BAN","!frío","!pablotequeremos"]
+AVAILABLE_COMMANDS = ["!baño", "!nopucmes", "!help", "!tocate", "!ducha", "!cafe", "!volvi", "!focus","!desayuno","!mirienda","!matcha","!ban","!cosorro","!joder","!frio","!perdon"]
+ALT_COMMANDS = ["!tócate", "!duchita", "!café", "!cafecito", "!volví","!desayunito","!merienda","!besito","!BAN","!frío","!pablotequeremos","!perdón"]
 
 bot = commands.Bot(command_prefix="!", intents=discord.Intents.all())
 
@@ -133,6 +133,9 @@ async def on_message(message):
         return
     if message.content.lower().split(' ', 1)[0].startswith('!frio') or message.content.lower().split(' ', 1)[0].startswith('!frío'):
         await message.channel.send('https://i.pinimg.com/originals/a6/fb/bb/a6fbbb147c557a0bdcc78dacc529fe4f.gif')
+        return
+    if message.content.lower().split(' ', 1)[0].startswith('!perdon') or message.content.lower().split(' ', 1)[0].startswith('!perdón'):
+        await message.channel.send('https://media.tenor.com/k1-dW3jBaUcAAAAM/extreme-bow2.gif')
         return
     if message.content.lower().split(' ', 1)[0].startswith('!pablotequeremos'):
         await message.channel.send('YO SI QUE OS QUIERO A USTEDE, CRIATURILLAS!!!')
